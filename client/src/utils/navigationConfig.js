@@ -1,0 +1,217 @@
+/**
+ * Centralized navigation routes, roles, and top-navbar metadata aligned with Stitch exports.
+ */
+export const NAV_ITEMS = [
+  {
+    key: 'dashboard',
+    label: 'Dashboard',
+    path: '/',
+    icon: 'dashboard',
+    roles: ['Super Admin', 'Department Admin', 'Faculty', 'Student'],
+  },
+  {
+    key: 'student-profile',
+    label: 'My Student Profile',
+    path: '/student-profile',
+    icon: 'badge',
+    roles: ['Student'],
+  },
+  {
+    key: 'students',
+    label: 'Student Directory',
+    path: '/students',
+    icon: 'school',
+    roles: ['Department Admin', 'Faculty'],
+  },
+  {
+    key: 'placements',
+    label: 'Placement Portal',
+    path: '/placements',
+    icon: 'work',
+    roles: ['Department Admin', 'Faculty', 'Student'],
+  },
+  {
+    key: 'users',
+    label: 'User Management',
+    path: '/users',
+    icon: 'group',
+    roles: ['Super Admin', 'Department Admin'],
+  },
+  {
+    key: 'departments',
+    label: 'Departments',
+    path: '/departments',
+    icon: 'domain',
+    roles: ['Super Admin', 'Department Admin'],
+  },
+  {
+    key: 'assets',
+    label: 'Asset Inventory',
+    path: '/assets',
+    icon: 'inventory_2',
+    roles: ['Super Admin', 'Department Admin', 'Faculty', 'Student'],
+  },
+  {
+    key: 'qr-tracking',
+    label: 'QR Tracking',
+    path: '/qr-tracking',
+    icon: 'qr_code_scanner',
+    roles: ['Super Admin', 'Department Admin', 'Faculty', 'Student'],
+  },
+  {
+    key: 'assignments',
+    label: 'Assignments',
+    path: '/assignments',
+    icon: 'assignment_ind',
+    roles: ['Super Admin', 'Department Admin', 'Faculty', 'Student'],
+  },
+  {
+    key: 'maintenance',
+    label: 'Maintenance',
+    path: '/maintenance',
+    icon: 'build',
+    badgeKey: 'maintenanceCount',
+    badgeVariant: 'neutral',
+    roles: ['Super Admin', 'Department Admin', 'Faculty'],
+  },
+  {
+    key: 'asset-history',
+    label: 'Asset History',
+    path: '/asset-history',
+    icon: 'history',
+    roles: ['Super Admin', 'Department Admin', 'Faculty'],
+  },
+  {
+    key: 'notices',
+    label: 'Notice Management',
+    path: '/notices',
+    icon: 'campaign',
+    roles: ['Super Admin', 'Department Admin', 'Faculty', 'Student'],
+  },
+  {
+    key: 'display-screens',
+    label: 'Display Screens',
+    path: '/display-screens',
+    icon: 'tv',
+    roles: ['Super Admin', 'Department Admin'],
+  },
+  {
+    key: 'notifications',
+    label: 'Notifications',
+    path: '/notifications',
+    icon: 'notifications',
+    badgeKey: 'unreadNotifications',
+    badgeVariant: 'error',
+    roles: ['Super Admin', 'Department Admin', 'Faculty', 'Student'],
+  },
+  {
+    key: 'analytics',
+    label: 'Analytics & Reports',
+    path: '/analytics',
+    icon: 'bar_chart',
+    roles: ['Super Admin', 'Department Admin'],
+  },
+  {
+    key: 'ai-assistant',
+    label: 'AI Assistant',
+    path: '/ai-assistant',
+    icon: 'smart_toy',
+    roles: ['Super Admin', 'Department Admin', 'Faculty', 'Student'],
+  },
+  {
+    key: 'settings',
+    label: 'Settings',
+    path: '/settings',
+    icon: 'settings',
+    roles: ['Super Admin', 'Department Admin', 'Faculty', 'Student'],
+  },
+];
+
+export const PAGE_META = {
+  '/': {
+    title: 'Dashboard Overview',
+    subtitle: 'Smart Campus & Asset Management System — A Smarter Campus, A Better Tomorrow.',
+    searchPlaceholder: 'Search assets, requests, notices...',
+    searchAriaLabel: 'Search assets, users, or notices',
+  },
+  '/users': {
+    title: 'User Management',
+    subtitle: 'Manage campus users, roles, departments and account permissions.',
+    searchPlaceholder: 'Search assets, requests, notices...',
+  },
+  '/departments': {
+    title: 'Departments Management',
+    subtitle: 'Manage campus departments, faculty allocation and department-wise assets.',
+    searchPlaceholder: 'Search assets, requests, notices...',
+  },
+  '/assets': {
+    title: 'Asset Inventory',
+    subtitle: 'Manage, monitor and track all campus assets from one place.',
+    searchPlaceholder: 'Search assets, requests, notices...',
+  },
+  '/qr-tracking': {
+    title: 'QR Code Tracking',
+    subtitle: 'Generate, scan and manage QR codes for campus assets.',
+    searchPlaceholder: 'Search assets, requests, notices...',
+  },
+  '/assignments': {
+    title: 'Asset Assignments',
+    subtitle: 'Manage asset allocation, transfers and returns across campus.',
+    searchPlaceholder: 'Search assets, requests, notices...',
+  },
+  '/maintenance': {
+    title: 'Maintenance Management',
+    subtitle: 'Monitor asset repairs, service requests and maintenance schedules.',
+    searchPlaceholder: 'Search assets, requests, notices...',
+  },
+  '/asset-history': {
+    title: 'Asset History',
+    subtitle: 'Track every asset activity, movement and status change across campus.',
+    searchPlaceholder: 'Search assets, requests, notices...',
+  },
+  '/notices': {
+    title: 'Notice Management',
+    subtitle: 'Create, schedule and publish important campus announcements.',
+    searchPlaceholder: 'Search assets, requests, notices...',
+  },
+  '/display-screens': {
+    title: 'Display Screens',
+    subtitle: 'Manage digital notice boards and campus display screens.',
+    searchPlaceholder: 'Search screens, assets, notices...',
+  },
+  '/notifications': {
+    title: 'Notifications',
+    subtitle: 'Monitor campus alerts, system updates and important activities.',
+    searchPlaceholder: 'Search alerts, assets, notices...',
+  },
+  '/analytics': {
+    title: 'Analytics & Reports',
+    subtitle: 'Get actionable insights into campus assets, departments and maintenance activities.',
+    searchPlaceholder: 'Search reports, assets...',
+  },
+  '/ai-assistant': {
+    title: 'Campus AI Assistant',
+    subtitle: 'Your intelligent assistant for campus asset management and operational insights.',
+    searchPlaceholder: 'Search assets, requests, notices...',
+  },
+  '/settings': {
+    title: 'System Settings',
+    subtitle: 'Manage system configuration, preferences and administrative controls.',
+    searchPlaceholder: 'Search settings, roles, or policies...',
+  },
+  '/student-profile': {
+    title: 'Student Profile',
+    subtitle: 'Academic records, technical skills, projects, certifications, and placement readiness.',
+    searchPlaceholder: 'Search campus...',
+  },
+  '/students': {
+    title: 'Student Directory',
+    subtitle: 'Browse and filter student academic profiles, CGPA, skills, and placement eligibility.',
+    searchPlaceholder: 'Search students...',
+  },
+  '/placements': {
+    title: 'Placement & Internship Management',
+    subtitle: 'Discover eligible company drives, register directly, and track applications.',
+    searchPlaceholder: 'Search companies, roles, or locations...',
+  },
+};
